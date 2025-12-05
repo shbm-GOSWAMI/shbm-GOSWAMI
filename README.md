@@ -3,7 +3,7 @@
 <div align="center">
 
   <!-- Animated Banner -->
-  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=00E5FF&center=true&vCenter=true&width=600&lines=Shubham+Goswami;AI+%26+ML+Developer;Deep+Learning+Engineer;RAG+%7C+LLMs+%7C+Vector+Search" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=00E5FF&center=true&vCenter=true&width=600&lines=Shubham+Goswami;AI+%26+ML+Developer;Deep+Learning+Engineer;RAG+%7C+LLMs+%7C+Vector+Search](https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=00E5FF&center=true&vCenter=true&width=600&lines=Shubham+Goswami;Software+Engineer;AI+%26+ML+Enthusiast;LLMs+%7C+RAG+%7C+Vector+Search" />
 
   <br/><br/>
 
