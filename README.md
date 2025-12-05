@@ -56,10 +56,18 @@
 
   <h2>📊 Coding Activity</h2>
 
-  <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=shbm-GOSWAMI&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shbm-GOSWAMI&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-  </div>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shbm-GOSWAMI&theme=tokyonight" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shbm-GOSWAMI&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shbm-GOSWAMI&theme=tokyonight" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shbm-GOSWAMI&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shbm-GOSWAMI&theme=tokyonight&utcOffset=5" />
+
+</div>
 
   <br/>
 
